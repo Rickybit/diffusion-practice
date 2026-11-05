@@ -3,7 +3,7 @@
 対象モデル: https://huggingface.co/LiquidAI/LFM2.5-8B-A1B-GGUF （`LFM2.5-8B-A1B-Q4_K_M.gguf`）
 
 ## 構成
-- `tasks.py` … 問題セット（20問）
+- `tasks.py` … 問題セット（22問）
   - chat（相談/要約/敬語/翻訳）
   - knowledge（知識QA）
   - search_rag（検索結果を根拠にした回答・回答不能の判定）
